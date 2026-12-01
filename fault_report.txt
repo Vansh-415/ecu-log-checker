@@ -1,0 +1,9 @@
+ECU / CAN Diagnostic Report
+---------------------------
+Total frames checked: 8
+Frames with faults  : 4
+
+t=6s | 0x18FEF100 -> High Coolant Temp, DTC P0217 (Engine Coolant Overheat)
+t=8s | 0x18FEF100 -> High Coolant Temp, Overspeed Warning, DTC P0219 (Engine Overspeed)
+t=10s | 0x18FEF100 -> Low 24V Battery, DTC P0562 (System Voltage Low)
+t=12s | 0x18FEF100 -> Corrupted CAN frame
